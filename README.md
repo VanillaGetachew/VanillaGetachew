@@ -1,35 +1,36 @@
-# Hi, I'm Vanilla Getachew
+<a href="https://vanilla-getachew.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Vanilla Getachew. Software engineer, full-stack and integration. I build and integrate production web platforms with Next.js, React, TypeScript, NestJS and PostgreSQL. Addis Ababa, Ethiopia. Open to remote and full-time roles."></picture></a>
 
-**Full-Stack & Integration Engineer** based in Addis Ababa, Ethiopia. Open to remote roles.
+<p>
+<a href="https://vanilla-getachew.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-site-dark.svg"><img src="assets/link-site-light.svg" height="48" alt="vanilla-getachew.vercel.app"></picture></a>
+<a href="https://www.linkedin.com/in/vanilla-getachew-977504301"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin-dark.svg"><img src="assets/link-linkedin-light.svg" height="48" alt="LinkedIn"></picture></a>
+<a href="mailto:vanillagech@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-mail-dark.svg"><img src="assets/link-mail-light.svg" height="48" alt="Email"></picture></a>
+<a href="https://vanilla-getachew.vercel.app/assets/Vanilla_Getachew_CV.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-cv-dark.svg"><img src="assets/link-cv-light.svg" height="48" alt="CV / Résumé (PDF)"></picture></a>
+</p>
 
-I build and support production web applications with **Next.js, React, TypeScript, NestJS and PostgreSQL**. I currently work at IE Network Solutions on Selamnew Operations, a multi-module platform covering project delivery, budget, sourcing, procurement and finance.
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub stats: contributions in the past year, years shipping in production, public repositories and longest streak."></picture>
 
-## What I work with
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/year-dark.svg"><img src="assets/year-light.svg" width="100%" alt="Contribution calendar for the past year, one square per day."></picture>
 
-- **Frontend:** React, Next.js, Angular, TypeScript, Tailwind CSS, shadcn/ui, TanStack Query, Zustand, React Hook Form, Zod
-- **Backend:** Node.js, NestJS, TypeORM, REST APIs, Swagger/OpenAPI, Socket.IO
-- **Data:** PostgreSQL, MySQL, SQL Server
-- **Auth:** JWT, Firebase Auth, role-based access control, tenant scoping
-- **Tools:** Docker, Git, GitHub, Postman, Jest
+<h3>Things I've built</h3>
 
-## Selected work
+<p>
+<a href="https://vanilla-getachew.vercel.app/#work"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-selamnew-dark.svg"><img src="assets/project-selamnew-light.svg" width="49%" alt="Selamnew Operations: an operations platform that carries a project from demand through budget, sourcing, procurement, logistics, inventory and finance. Next.js, NestJS, TypeORM, PostgreSQL, Docker."></picture></a>
+<a href="https://github.com/VanillaGetachew/akukulu"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-akukulu-dark.svg"><img src="assets/project-akukulu-light.svg" width="49%" alt="Akukulu: a Telegram Mini App with five real-time multiplayer games, server-owned game state, tested rule engines and an idempotent points ledger. NestJS, Next.js, Socket.IO, PostgreSQL, Redis."></picture></a>
+</p>
 
-| Project | What it is | Stack |
-| --- | --- | --- |
-| **Selamnew Operations** (private, IE Network Solutions) | Operations platform linking project demand through budget, sourcing, procurement and finance. I work across Project Management, Budget, master data, Accounts Payable and dashboards. | Next.js, React, NestJS, TypeORM, PostgreSQL, Docker |
-| [**SmartRecruit**](https://github.com/VanillaGetachew/SmartRecruit) | Recruitment platform with role-based access, job and candidate management, status tracking and notifications. | React, Redux, NestJS, PostgreSQL |
-| [**Driving License Registration**](https://github.com/VanillaGetachew/DriversLicenseTestRegistration) | Frontend modules for the Addis Ababa Transport Bureau's licensing system. | Angular, Angular Material, REST APIs |
+<p>
+<a href="https://github.com/VanillaGetachew/DriversLicenseTestRegistration"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-license-dark.svg"><img src="assets/project-license-light.svg" width="49%" alt="Driving License Registration System for the Addis Ababa Transport Bureau, built in Angular and Angular Material against REST APIs."></picture></a>
+<a href="https://github.com/VanillaGetachew/SmartRecruit"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-recruit-dark.svg"><img src="assets/project-recruit-light.svg" width="49%" alt="SmartRecruit: a recruitment platform with role-based access, job and candidate management and notifications. React, Redux, NestJS, PostgreSQL."></picture></a>
+</p>
 
-Most of my day-to-day commits are in private company repositories, which is why the contribution graph is busier than the public repo list.
+<h3>Right now</h3>
 
-## Certifications
+- **Tech Engineer, Software Integration & Support at IE Network Solutions** (Mar 2025 – now). I ship around three fixes or features a week on Selamnew Operations: Next.js / React features against NestJS services, Accounts Payable logic in TypeORM with Jest tests, and debugging API, auth and data-sync issues in production.
+- **Before that:** Angular modules for the Addis Ababa Transport Bureau and a LangGraph agent workflow in Python at Custard Computing, and Power Apps / Power Automate automation at Vision5Tech.
+- **Daily stack:** Next.js · React · TypeScript · TanStack Query · Zustand · NestJS · TypeORM · PostgreSQL · Docker · Firebase Auth · Socket.IO
+- **Certified:** Full-Stack Integration (Microsoft) · API Integration (Coursera) · NestJS Fundamentals · React Frontend Developer
+- **Studied:** B.Sc. Software Engineering, Addis Ababa Science and Technology University (2019 – 2024)
 
-- Full-Stack Integration (Microsoft, 2025)
-- API Integration: End-to-End Web Development (Coursera, 2025)
-- NestJS Fundamentals (NestJS, 2025)
-- React Frontend Developer (W3Schools, 2025)
+Open to full-stack, frontend and integration roles, remote or in Addis Ababa. Fastest reply: [vanillagech@gmail.com](mailto:vanillagech@gmail.com).
 
-## Contact
-
-- LinkedIn: [linkedin.com/in/vanilla-getachew-977504301](https://www.linkedin.com/in/vanilla-getachew-977504301)
-- Email: vanillagech@gmail.com
+<sub>Every picture here is drawn by <a href="scripts/build.mjs">scripts/build.mjs</a> and redrawn every night from my GitHub data.</sub>
